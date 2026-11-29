@@ -1,0 +1,9 @@
+{
+  "name": "gridsentinel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GridSentinel - agen grid trading adaptif-volatilitas dengan RiskVault on-chain (HSK Chain testnet)",
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}

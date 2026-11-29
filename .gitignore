@@ -1,0 +1,17 @@
+# === SECRETS — never commit ===
+.wallet.json
+.wallet*.json
+!.wallet.example.json
+.env
+.env.*
+*.key
+*.pem
+
+# === Runtime logs / session state ===
+logs/
+
+# === Dependencies & build output ===
+node_modules/
+contracts/cache/
+contracts/out/
+*.lock

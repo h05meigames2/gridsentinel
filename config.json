@@ -1,0 +1,1 @@
+{"agent":{"baseGridSpacingPct":2.0,"emaPeriod":8,"gridLevels":3,"intervalMs":20000,"maxSpacingPct":6.0,"maxTradeFractionOfPortfolio":0.2,"minSpacingPct":1.2,"tradeSizeUsd":4000,"volWindow":10},"chainId":133,"drift":{"bandHigh":1.18,"bandLow":0.85,"intervalMs":14000,"maxSwapTokens":4500,"minSwapTokens":1500,"targetPrice":1.0},"rpcUrl":"https://testnet.hsk.xyz","uiPort":8791}
